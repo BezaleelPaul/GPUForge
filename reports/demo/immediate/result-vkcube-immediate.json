@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "label": "vkcube-immediate",
+  "command": [
+    "vkcube",
+    "--c",
+    "900"
+  ],
+  "duration_seconds": 6,
+  "output_dir": "reports/demo/immediate",
+  "log_file": "reports/demo/immediate/vkcube_2026-12-01_18-16-19.csv",
+  "returncode": 0,
+  "timed_out": false,
+  "notes": [],
+  "result": {
+    "label": "vkcube-immediate",
+    "source": "reports/demo/immediate/vkcube_2026-12-01_18-16-19.csv",
+    "timestamp": "2026-12-01T18:16:33+0530",
+    "metrics": {
+      "samples": 30,
+      "avg_fps": 76.05961666666667,
+      "min_fps": 59.5803,
+      "max_fps": 297.433,
+      "one_percent_low_fps": 59.5803,
+      "point_one_percent_low_fps": 59.5803,
+      "p99_fps": 59.60225299999999,
+      "avg_frametime_ms": 15.529328666666666,
+      "p99_frametime_ms": 16.777922999999998,
+      "frametime_stdev_ms": 3.4145423020538788,
+      "frametime_consistency": 0.21987700662058318,
+      "gpu_load_avg": 0.0,
+      "gpu_load_max": 0.0,
+      "cpu_load_avg": 6.88072,
+      "cpu_load_max": 9.31373,
+      "cpu_temp_avg": 47.0,
+      "cpu_temp_max": 47.0,
+      "gpu_temp_avg": 0.0,
+      "gpu_temp_max": 0.0,
+      "gpu_core_clock_avg": 300.0,
+      "gpu_core_clock_max": 300.0,
+      "ram_used_avg": 4.891467333333334,
+      "ram_used_max": 4.93703,
+      "swap_used_avg": 0.281239,
+      "swap_used_max": 0.281239
+    },
+    "environment": {
+      "os": "Ubuntu 26.04 LTS",
+      "cpu": "Intel Core i5-7300U CPU @ 2.60GHz",
+      "gpu": "Intel(R) HD Graphics 620 (KBL GT2)",
+      "ram": "8004500",
+      "kernel": "7.0.0-44-generic",
+      "cpuscheduler": "powersave"
+    },
+    "columns": [
+      "fps",
+      "frametime",
+      "cpu_load",
+      "cpu_power",
+      "gpu_load",
+      "cpu_temp",
+      "gpu_temp",
+      "gpu_core_clock",
+      "gpu_mem_clock",
+      "gpu_vram_used",
+      "gpu_power",
+      "ram_used",
+      "swap_used",
+      "process_rss",
+      "cpu_mhz",
+      "elapsed"
+    ],
+    "notes": [
+      "GPU load reported as 0 (MangoHud cannot read this sensor on the iGPU).",
+      "GPU temperature unavailable on this iGPU."
+    ],
+    "real_fps": true,
+    "generated_fps": false
+  }
+}

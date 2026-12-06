@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "tool": "gpuforge",
+  "generated_at": "2026-12-01T19:36:12+0530",
+  "hardware": {
+    "timestamp": "2026-12-01T19:36:08+0530",
+    "system": {
+      "cpu_model": "Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz",
+      "physical_cores": 2,
+      "logical_cores": 4,
+      "ram_total_mb": 7816,
+      "ram_available_mb": 3026,
+      "swap_total_mb": 7816,
+      "kernel": "7.0.0-44-generic",
+      "distro": "Ubuntu 26.04 LTS",
+      "desktop": "ubuntu:GNOME",
+      "session_type": "wayland",
+      "power_profile": "balanced",
+      "ac_online": true,
+      "battery_percent": 100
+    },
+    "gpus": [
+      {
+        "vendor": "intel",
+        "name": "Intel Corporation Kaby Lake-U GT2 [HD Graphics 620]",
+        "pci_id": "8086:5916",
+        "driver": "i915",
+        "integrated": true,
+        "vram_mb": 7816,
+        "shared_memory": true,
+        "render_node": "/dev/dri/renderD128",
+        "frequency": {
+          "cur": 417,
+          "min": 300,
+          "max": 1100,
+          "boost": 1100,
+          "rp0": 1100,
+          "rp1": 300,
+          "rpn": 300,
+          "act": 417
+        },
+        "opengl": {
+          "vendor": "Intel",
+          "renderer": "Mesa Intel(R) HD Graphics 620 (KBL GT2)",
+          "version": "4.6 (Compatibility Profile) Mesa 26.0.8-1ubuntu0.3",
+          "core_version": "4.6 (Core Profile) Mesa 26.0.8-1ubuntu0.3",
+          "glsl": "4.60",
+          "video_memory_mb": 7816,
+          "unified_memory": true,
+          "max_core": "4.6",
+          "direct_rendering": true
+        },
+        "vulkan": {
+          "index": 0,
+          "api_version": "1.4.335",
+          "driver_version": "26.0.8",
+          "vendor_id": "0x8086",
+          "device_id": "0x5916",
+          "device_type": "PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+          "name": "Intel(R) HD Graphics 620 (KBL GT2)",
+          "driver_id": "DRIVER_ID_INTEL_OPEN_SOURCE_MESA",
+          "driver_name": "Intel open-source Mesa driver",
+          "driver_info": "Mesa 26.0.8-1ubuntu0.3",
+          "conformance_version": "1.4.0.0",
+          "deviceuuid": "86801659-0200-0000-0002-000000000000",
+          "driveruuid": "d813f844-3e23-d162-63e1-632a14fbedd2"
+        },
+        "extensions": [
+          "VK_AMD_buffer_marker",
+          "VK_EXT_4444_formats",
+          "VK_EXT_attachment_feedback_loop_dynamic_state",
+          "VK_EXT_attachment_feedback_loop_layout",
+          "VK_EXT_border_color_swizzle",
+          "VK_EXT_buffer_device_address",
+          "VK_EXT_calibrated_timestamps",
+          "VK_EXT_color_write_enable",
+          "VK_EXT_conditional_rendering",
+          "VK_EXT_conservative_rasterization",
+          "VK_EXT_custom_border_color",
+          "VK_EXT_depth_bias_control",
+          "VK_EXT_depth_clamp_control",
+          "VK_EXT_depth_clamp_zero_one",
+          "VK_EXT_depth_clip_control",
+          "VK_EXT_depth_clip_enable",
+          "VK_EXT_descriptor_buffer",
+          "VK_EXT_descriptor_indexing",
+          "VK_EXT_device_memory_report",
+          "VK_EXT_display_control",
+          "VK_EXT_dynamic_rendering_unused_attachments",
+          "VK_EXT_extended_dynamic_state",
+          "VK_EXT_extended_dynamic_state2",
+          "VK_EXT_extended_dynamic_state3",
+          "VK_EXT_external_memory_acquire_unmodified",
+          "VK_EXT_external_memory_dma_buf",
+          "VK_EXT_external_memory_host",
+          "VK_EXT_fragment_shader_interlock",
+          "VK_EXT_global_priority",
+          "VK_EXT_global_priority_query",
+          "VK_EXT_graphics_pipeline_library",
+          "VK_EXT_hdr_metadata",
+          "VK_EXT_host_image_copy",
+          "VK_EXT_host_query_reset",
+          "VK_EXT_image_2d_view_of_3d",
+          "VK_EXT_image_drm_format_modifier",
+          "VK_EXT_image_robustness",
+          "VK_EXT_image_sliced_view_of_3d",
+          "VK_EXT_image_view_min_lod",
+          "VK_EXT_index_type_uint8",
+          "VK_EXT_inline_uniform_block",
+          "VK_EXT_legacy_dithering",
+          "VK_EXT_legacy_vertex_attributes",
+          "VK_EXT_line_rasterization",
+          "VK_EXT_load_store_op_none",
+          "VK_EXT_map_memory_placed",
+          "VK_EXT_memory_budget",
+          "VK_EXT_multi_draw",
+          "VK_EXT_mutable_descriptor_type",
+          "VK_EXT_nested_command_buffer",
+          "VK_EXT_non_seamless_cube_map",
+          "VK_EXT_pci_bus_info",
+          "VK_EXT_physical_device_drm",
+          "VK_EXT_pipeline_creation_cache_control",
+          "VK_EXT_pipeline_creation_feedback",
+          "VK_EXT_pipeline_robustness",
+          "VK_EXT_post_depth_coverage",
+          "VK_EXT_primitive_topology_list_restart",
+          "VK_EXT_primitives_generated_query",
+          "VK_EXT_private_data",
+          "VK_EXT_provoking_vertex",
+          "VK_EXT_queue_family_foreign",
+          "VK_EXT_robustness2",
+          "VK_EXT_sample_locations",
+          "VK_EXT_sampler_filter_minmax",
+          "VK_EXT_scalar_block_layout",
+          "VK_EXT_separate_stencil_usage",
+          "VK_EXT_shader_atomic_float",
+          "VK_EXT_shader_atomic_float2",
+          "VK_EXT_shader_demote_to_helper_invocation",
+          "VK_EXT_shader_image_atomic_int64",
+          "VK_EXT_shader_module_identifier",
+          "VK_EXT_shader_object",
+          "VK_EXT_shader_replicated_composites",
+          "VK_EXT_shader_stencil_export",
+          "VK_EXT_shader_subgroup_ballot",
+          "VK_EXT_shader_subgroup_vote",
+          "VK_EXT_shader_uniform_buffer_unsized_array",
+          "VK_EXT_shader_viewport_index_layer",
+          "VK_EXT_subgroup_size_control",
+          "VK_EXT_swapchain_maintenance1",
+          "VK_EXT_texel_buffer_alignment",
+          "VK_EXT_tooling_info",
+          "VK_EXT_transform_feedback",
+          "VK_EXT_vertex_attribute_divisor",
+          "VK_EXT_vertex_input_dynamic_state",
+          "VK_EXT_ycbcr_2plane_444_formats",
+          "VK_EXT_ycbcr_image_arrays",
+          "VK_GOOGLE_decorate_string",
+          "VK_GOOGLE_hlsl_functionality1",
+          "VK_GOOGLE_user_type",
+          "VK_INTEL_shader_integer_functions2",
+          "VK_KHR_16bit_storage",
+          "VK_KHR_8bit_storage",
+          "VK_KHR_bind_memory2",
+          "VK_KHR_buffer_device_address",
+          "VK_KHR_calibrated_timestamps",
+          "VK_KHR_compute_shader_derivatives",
+          "VK_KHR_copy_commands2",
+          "VK_KHR_create_renderpass2",
+          "VK_KHR_dedicated_allocation",
+          "VK_KHR_deferred_host_operations",
+          "VK_KHR_depth_clamp_zero_one",
+          "VK_KHR_depth_stencil_resolve",
+          "VK_KHR_descriptor_update_template",
+          "VK_KHR_device_group",
+          "VK_KHR_draw_indirect_count",
+          "VK_KHR_driver_properties",
+          "VK_KHR_dynamic_rendering",
+          "VK_KHR_dynamic_rendering_local_read",
+          "VK_KHR_external_fence",
+          "VK_KHR_external_fence_fd",
+          "VK_KHR_external_memory",
+          "VK_KHR_external_memory_fd",
+          "VK_KHR_external_semaphore",
+          "VK_KHR_external_semaphore_fd",
+          "VK_KHR_format_feature_flags2",
+          "VK_KHR_get_memory_requirements2",
+          "VK_KHR_global_priority",
+          "VK_KHR_image_format_list",
+          "VK_KHR_imageless_framebuffer",
+          "VK_KHR_incremental_present",
+          "VK_KHR_index_type_uint8",
+          "VK_KHR_line_rasterization",
+          "VK_KHR_load_store_op_none",
+          "VK_KHR_maintenance1",
+          "VK_KHR_maintenance10",
+          "VK_KHR_maintenance2",
+          "VK_KHR_maintenance3",
+          "VK_KHR_maintenance4",
+          "VK_KHR_maintenance5",
+          "VK_KHR_maintenance6",
+          "VK_KHR_maintenance7",
+          "VK_KHR_maintenance8",
+          "VK_KHR_maintenance9",
+          "VK_KHR_map_memory2",
+          "VK_KHR_multiview",
+          "VK_KHR_pipeline_binary",
+          "VK_KHR_pipeline_executable_properties",
+          "VK_KHR_pipeline_library",
+          "VK_KHR_present_id",
+          "VK_KHR_present_id2",
+          "VK_KHR_present_wait",
+          "VK_KHR_present_wait2",
+          "VK_KHR_push_descriptor",
+          "VK_KHR_relaxed_block_layout",
+          "VK_KHR_robustness2",
+          "VK_KHR_sampler_mirror_clamp_to_edge",
+          "VK_KHR_sampler_ycbcr_conversion",
+          "VK_KHR_separate_depth_stencil_layouts",
+          "VK_KHR_shader_atomic_int64",
+          "VK_KHR_shader_clock",
+          "VK_KHR_shader_draw_parameters",
+          "VK_KHR_shader_expect_assume",
+          "VK_KHR_shader_float16_int8",
+          "VK_KHR_shader_float_controls",
+          "VK_KHR_shader_float_controls2",
+          "VK_KHR_shader_integer_dot_product",
+          "VK_KHR_shader_maximal_reconvergence",
+          "VK_KHR_shader_non_semantic_info",
+          "VK_KHR_shader_quad_control",
+          "VK_KHR_shader_relaxed_extended_instruction",
+          "VK_KHR_shader_subgroup_extended_types",
+          "VK_KHR_shader_subgroup_rotate",
+          "VK_KHR_shader_subgroup_uniform_control_flow",
+          "VK_KHR_shader_terminate_invocation",
+          "VK_KHR_shader_untyped_pointers",
+          "VK_KHR_spirv_1_4",
+          "VK_KHR_storage_buffer_storage_class",
+          "VK_KHR_swapchain",
+          "VK_KHR_swapchain_maintenance1",
+          "VK_KHR_swapchain_mutable_format",
+          "VK_KHR_synchronization2",
+          "VK_KHR_timeline_semaphore",
+          "VK_KHR_uniform_buffer_standard_layout",
+          "VK_KHR_variable_pointers",
+          "VK_KHR_vertex_attribute_divisor",
+          "VK_KHR_vulkan_memory_model",
+          "VK_KHR_workgroup_memory_explicit_layout",
+          "VK_KHR_zero_initialize_workgroup_memory",
+          "VK_MESA_image_alignment_control",
+          "VK_NV_compute_shader_derivatives",
+          "VK_VALVE_mutable_descriptor_type"
+        ]
+      }
+    ],
+    "display": {
+      "outputs": [
+        {
+          "name": "eDP-1",
+          "connected": true,
+          "width": 1920,
+          "height": 1080,
+          "refresh_hz": 59.96,
+          "primary": true
+        }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "refresh_hz": 59.96,
+      "compositor": "ubuntu:GNOME",
+      "scale": 1.0
+    },
+    "tools": {
+      "vulkaninfo": {
+        "name": "vulkaninfo",
+        "available": true,
+        "path": "/usr/bin/vulkaninfo",
+        "version": "1.4.341.0+dfsg1-1"
+      },
+      "glxinfo": {
+        "name": "glxinfo",
+        "available": true,
+        "path": "/usr/bin/glxinfo",
+        "version": "9.0.0-2build1"
+      },
+      "eglinfo": {
+        "name": "eglinfo",
+        "available": true,
+        "path": "/usr/bin/eglinfo",
+        "version": "9.0.0-2build1"
+      },
+      "mangohud": {
+        "name": "mangohud",
+        "available": true,
+        "path": "/usr/bin/mangohud",
+        "version": "0.8.2~rc2-1"
+      },
+      "gamemoderun": {
+        "name": "gamemoderun",
+        "available": true,
+        "path": "/usr/games/gamemoderun",
+        "version": "1.8.2-2build1"
+      },
+      "gamescope": {
+        "name": "gamescope",
+        "available": true,
+        "path": "/usr/games/gamescope",
+        "version": "3.16.20+ds-1"
+      },
+      "steam": {
+        "name": "steam",
+        "available": true,
+        "path": "/usr/games/steam",
+        "version": "1:1.0.0.85~ds-2build1"
+      },
+      "intel_gpu_top": {
+        "name": "intel_gpu_top",
+        "available": true,
+        "path": "/usr/bin/intel_gpu_top",
+        "version": "2.3-1"
+      },
+      "nvidia-smi": {
+        "name": "nvidia-smi",
+        "available": false,
+        "path": null,
+        "version": null
+      },
+      "sensors": {
+        "name": "sensors",
+        "available": true,
+        "path": "/usr/bin/sensors",
+        "version": "1:3.6.2-2build1"
+      },
+      "inxi": {
+        "name": "inxi",
+        "available": true,
+        "path": "/usr/bin/inxi",
+        "version": "3.3.40-1-1"
+      },
+      "vkcube": {
+        "name": "vkcube",
+        "available": true,
+        "path": "/usr/bin/vkcube",
+        "version": "1.4.341.0+dfsg1-1"
+      },
+      "lsfg-vk": {
+        "name": "lsfg-vk",
+        "available": false,
+        "path": null,
+        "version": null
+      },
+      "powerprofilesctl": {
+        "name": "powerprofilesctl",
+        "available": true,
+        "path": "/usr/bin/powerprofilesctl",
+        "version": "0.30-2"
+      }
+    },
+    "vulkan_layers": [
+      "VK_LAYER_FROG_gamescope_wsi_x86_64",
+      "VK_LAYER_INTEL_nullhw",
+      "VK_LAYER_MANGOHUD_overlay_x86_64",
+      "VK_LAYER_MESA_anti_lag",
+      "VK_LAYER_MESA_device_select",
+      "VK_LAYER_MESA_overlay",
+      "VK_LAYER_MESA_screenshot",
+      "VK_LAYER_VALVE_steam_fossilize_32",
+      "VK_LAYER_VALVE_steam_fossilize_64",
+      "VK_LAYER_VALVE_steam_overlay_32",
+      "VK_LAYER_VALVE_steam_overlay_64",
+      "VK_LAYER_VKBASALT_post_processing"
+    ],
+    "thermal": {
+      "cpu_temp_c": 72.0,
+      "gpu_temp_c": null,
+      "fan_rpm": 4703,
+      "ac_online": true,
+      "battery_percent": 100,
+      "power_profile": "balanced",
+      "warnings": []
+    },
+    "caches": [
+      {
+        "name": "Mesa GL shader cache",
+        "path": "/home/bezaleelpaul/.cache/mesa_shader_cache",
+        "size_bytes": 45350912,
+        "exists": true
+      },
+      {
+        "name": "Mesa shader cache DB",
+        "path": "/home/bezaleelpaul/.cache/mesa_shader_cache_db",
+        "size_bytes": 1953792,
+        "exists": true
+      },
+      {
+        "name": "Mesa Vulkan cache",
+        "path": "/home/bezaleelpaul/.cache/vulkan",
+        "size_bytes": null,
+        "exists": false
+      },
+      {
+        "name": "NVIDIA cache",
+        "path": "/home/bezaleelpaul/.cache/nvidia",
+        "size_bytes": null,
+        "exists": false
+      },
+      {
+        "name": "Steam shader cache",
+        "path": "/home/bezaleelpaul/.local/share/Steam/steamapps/shadercache",
+        "size_bytes": null,
+        "exists": false
+      }
+    ],
+    "notes": []
+  },
+  "drivers": {
+    "kind": "Mesa iris (OpenGL) + ANV (Vulkan)",
+    "mesa_version": "26.0.8-1ubuntu0.3",
+    "kernel_driver": "i915",
+    "opengl": "4.6 (Compatibility Profile) Mesa 26.0.8-1ubuntu0.3",
+    "vulkan": "1.4.335",
+    "vulkan_driver": "Intel open-source Mesa driver"
+  },
+  "compatibility": {
+    "vendor": "intel",
+    "models": [
+      "HD Graphics 620",
+      "5916",
+      "5917"
+    ],
+    "driver": "Mesa iris (OpenGL) + ANV (Vulkan)",
+    "supported": [
+      "hardware detection",
+      "resolution scaling",
+      "Mesa shader cache",
+      "mesa_glthread",
+      "GameMode",
+      "MangoHud telemetry",
+      "FSR 1.0 via Proton or Gamescope"
+    ],
+    "not_recommended": [
+      "LSFG-VK frame generation",
+      "high-quality MSAA",
+      "native 1080p in AAA titles"
+    ],
+    "notes": "Dual-core/4-thread CPU + shared memory is the limiting factor. 960x540-1024x576 or 720p is realistic.",
+    "matched_model": "Intel Corporation Kaby Lake-U GT2 [HD Graphics 620]",
+    "pci_id": "8086:5916"
+  },
+  "capabilities": {
+    "summary": {
+      "total": 11,
+      "supported": 10,
+      "unsupported": 1,
+      "experimental_supported": 3
+    },
+    "items": [
+      {
+        "id": "intel.mesa_glthread",
+        "name": "Mesa threaded OpenGL dispatch",
+        "category": "rendering",
+        "vendor": "intel",
+        "description": "Moves OpenGL command submission to a worker thread so the game thread spends less time serialising driver work.",
+        "expected_benefit": "Small-to-moderate FPS gain and better frame pacing in CPU-bound OpenGL games; most useful on 2-core/4-thread CPUs like the i5-7300U.",
+        "potential_cost": "Slightly higher CPU and memory use; a few old GL apps dislike it.",
+        "risk": "low",
+        "env": {
+          "mesa_glthread": "true"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Intel GPU",
+          "Mesa OpenGL driver",
+          "OpenGL game"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "Intel GPU + Mesa OpenGL detected"
+      },
+      {
+        "id": "intel.shader_cache",
+        "name": "Persistent Mesa shader cache",
+        "category": "shader",
+        "vendor": "intel",
+        "description": "Raises the on-disk Mesa shader cache ceiling so compiled shaders survive across runs and levels.",
+        "expected_benefit": "Fewer shader-compilation hitches after the first run.",
+        "potential_cost": "Up to 4 GiB of disk in the cache directory.",
+        "risk": "low",
+        "env": {
+          "MESA_SHADER_CACHE_MAX_SIZE": "4G"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Mesa driver"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Unset MESA_SHADER_CACHE_MAX_SIZE (the default cache limit applies).",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "Intel GPU + Mesa driver detected"
+      },
+      {
+        "id": "intel.vk_present_immediate",
+        "name": "Vulkan immediate present mode",
+        "category": "latency",
+        "vendor": "intel",
+        "description": "Asks Mesa's ANV Vulkan driver to use immediate presentation instead of FIFO/vsync when the application allows it.",
+        "expected_benefit": "Lower input latency and an uncapped render rate in some Vulkan titles.",
+        "potential_cost": "Visible screen tearing; some titles ignore the requested mode.",
+        "risk": "medium",
+        "env": {
+          "MESA_VK_WSI_PRESENT_MODE": "immediate"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Intel Vulkan (ANV)",
+          "Vulkan game"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": true,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "Intel Vulkan (ANV) detected"
+      },
+      {
+        "id": "intel.anv_queue_thread",
+        "name": "Disable ANV extra queue thread",
+        "category": "scheduling",
+        "vendor": "intel",
+        "description": "Disables one of ANV's submission helper threads on very small CPUs to reduce context switching.",
+        "expected_benefit": "Occasionally smoother latency on 2-core CPUs.",
+        "potential_cost": "Can reduce Vulkan throughput; behaviour is driver-version specific.",
+        "risk": "medium",
+        "env": {
+          "ANV_QUEUE_THREAD_DISABLE": "1"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Intel Vulkan (ANV)"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": true,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "Intel Vulkan (ANV) detected"
+      },
+      {
+        "id": "generic.gamemode",
+        "name": "Feral GameMode",
+        "category": "scheduling",
+        "vendor": "generic",
+        "description": "Wraps the game with GameMode, which temporarily requests a performance CPU/GPU profile while the process runs.",
+        "expected_benefit": "Better frame pacing and slightly higher clocks on CPU-bound titles.",
+        "potential_cost": "Higher power/heat while active; it does not raise maximum FPS by itself.",
+        "risk": "low",
+        "env": {},
+        "command_prefix": [
+          "gamemoderun"
+        ],
+        "requires": [
+          "gamemoderun"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "gamemoderun found"
+      },
+      {
+        "id": "generic.mangohud",
+        "name": "MangoHud telemetry",
+        "category": "telemetry",
+        "vendor": "generic",
+        "description": "Displays/logs FPS, frame time, GPU/CPU load, RAM and temperatures.",
+        "expected_benefit": "Makes real FPS, 1% lows and frame-time consistency measurable.",
+        "potential_cost": "Small rendering overhead; disable for the cleanest run.",
+        "risk": "low",
+        "env": {
+          "MANGOHUD": "1"
+        },
+        "command_prefix": [
+          "mangohud"
+        ],
+        "requires": [
+          "mangohud"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": false,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "mangohud found"
+      },
+      {
+        "id": "generic.proton_fsr",
+        "name": "Proton FSR 1.0 upscaling",
+        "category": "upscaling",
+        "vendor": "generic",
+        "description": "Asks Proton/Wine to render at a lower internal resolution and upscale with AMD FidelityFX Super Resolution 1.0.",
+        "expected_benefit": "Large FPS gain when GPU-bound, because far fewer pixels are shaded.",
+        "potential_cost": "Softer image and blurrier UI text; only applies to Proton/Wine games.",
+        "risk": "low",
+        "env": {
+          "WINE_FULLSCREEN_FSR": "1",
+          "WINE_FULLSCREEN_FSR_STRENGTH": "2"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Proton or Wine",
+          "Fullscreen or borderless game"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "Steam found; FSR applies to Proton titles"
+      },
+      {
+        "id": "generic.gamescope_fsr",
+        "name": "Gamescope FSR upscaling",
+        "category": "upscaling",
+        "vendor": "generic",
+        "description": "Runs the game through Gamescope at a lower render resolution and upscales to the display with FSR.",
+        "expected_benefit": "Resolution-independent FPS gain for Vulkan/GL games.",
+        "potential_cost": "Compositor overhead, possible input-latency increase; needs Gamescope.",
+        "risk": "medium",
+        "env": {},
+        "command_prefix": [],
+        "requires": [
+          "gamescope",
+          "Vulkan or OpenGL game"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "gamescope found"
+      },
+      {
+        "id": "generic.anti_lag",
+        "name": "Mesa anti-lag Vulkan layer",
+        "category": "latency",
+        "vendor": "generic",
+        "description": "Enables the VK_AMD_anti_lag implementation shipped with Mesa.",
+        "expected_benefit": "Reduced input latency in titles that support the extension.",
+        "potential_cost": "No effect in unsupported titles; experimental.",
+        "risk": "medium",
+        "env": {
+          "VK_INSTANCE_LAYERS": "VK_LAYER_MESA_anti_lag"
+        },
+        "command_prefix": [],
+        "requires": [
+          "Mesa Vulkan",
+          "VK_LAYER_MESA_anti_lag"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": true,
+        "benchmark_only": false,
+        "supported": true,
+        "reason": "VK_LAYER_MESA_anti_lag is available"
+      },
+      {
+        "id": "generic.vblank_off",
+        "name": "Disable vsync (measurement only)",
+        "category": "benchmarking",
+        "vendor": "generic",
+        "description": "Removes the vsync cap so you can see the real render rate. Only for benchmarking, never for normal play.",
+        "expected_benefit": "Reveals genuine uncapped FPS and frame time.",
+        "potential_cost": "Screen tearing and wasted power; not a gameplay optimisation.",
+        "risk": "low",
+        "env": {
+          "vblank_mode": "0"
+        },
+        "command_prefix": [],
+        "requires": [
+          "OpenGL game"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": false,
+        "verified": false,
+        "experimental": false,
+        "benchmark_only": true,
+        "supported": true,
+        "reason": "OpenGL renderer detected"
+      },
+      {
+        "id": "framegen.lsfg_vk",
+        "name": "LSFG-VK frame generation",
+        "category": "framegen",
+        "vendor": "generic",
+        "description": "Optional Vulkan frame-interpolation layer. Generated frames are NOT game-rendered FPS and add latency.",
+        "expected_benefit": "Higher displayed frame rate on supported hardware.",
+        "potential_cost": "Added latency, artefacts, and no gain in real render throughput.",
+        "risk": "high",
+        "env": {},
+        "command_prefix": [],
+        "requires": [
+          "LSFG-VK installed",
+          "Supported Vulkan GPU"
+        ],
+        "activation": "Process-local environment variable; no system files are modified.",
+        "rollback": "Do not pass this environment variable / wrapper.",
+        "benchmark_required": true,
+        "verified": false,
+        "experimental": true,
+        "benchmark_only": false,
+        "supported": false,
+        "reason": "No lsfg-vk executable, library, Vulkan layer manifest, or config was found. Frame generation is unavailable."
+      }
+    ]
+  },
+  "recommended_profile": {
+    "preset": "performance",
+    "resolution": "960x540",
+    "fsr": true,
+    "fsr_strength": 2,
+    "gamemode": true,
+    "mangohud": true,
+    "gamescope": true,
+    "env": {
+      "MESA_SHADER_CACHE_MAX_SIZE": "4G",
+      "mesa_glthread": "true",
+      "WINE_FULLSCREEN_FSR": "1",
+      "WINE_FULLSCREEN_FSR_STRENGTH": "2",
+      "MANGOHUD": "1"
+    },
+    "notes": [
+      "Starts at 960x540 and upscales to the display resolution; raise to native if FPS allows.",
+      "Device 5916 is a known Intel profile target.",
+      "Frame generation is not recommended on HD 620; see `gpuforge framegen status`."
+    ],
+    "vendor": "intel",
+    "optimisations": [
+      "generic.gamemode",
+      "intel.shader_cache",
+      "intel.mesa_glthread",
+      "generic.proton_fsr",
+      "generic.gamescope_fsr",
+      "generic.mangohud"
+    ],
+    "capabilities": {
+      "supported": [
+        "intel.mesa_glthread",
+        "intel.shader_cache",
+        "intel.vk_present_immediate",
+        "intel.anv_queue_thread",
+        "generic.gamemode",
+        "generic.mangohud",
+        "generic.proton_fsr",
+        "generic.gamescope_fsr",
+        "generic.anti_lag",
+        "generic.vblank_off"
+      ],
+      "unsupported": [
+        "framegen.lsfg_vk"
+      ]
+    }
+  },
+  "framegen": {
+    "available": false,
+    "reason": "No lsfg-vk executable, library, Vulkan layer manifest, or config was found. Frame generation is unavailable.",
+    "version": null,
+    "executable": null,
+    "libraries": [],
+    "layer_names": [],
+    "config_paths": []
+  },
+  "memory": {
+    "readings": {
+      "ram_total_mb": 7816,
+      "ram_available_mb": 2942,
+      "ram_used_percent": 62.4,
+      "swap_total_mb": 7816,
+      "swap_free_mb": 6499,
+      "swap_used_percent": 16.9,
+      "zram": [
+        {
+          "name": "zram0",
+          "disksize_bytes": 8196608000,
+          "mem_used_bytes": 0,
+          "data_bytes": 10521
+        }
+      ],
+      "pressure": {
+        "some": {
+          "avg10": 0.02,
+          "avg60": 0.04,
+          "avg300": 0.07,
+          "total": 6401745.0
+        },
+        "full": {
+          "avg10": 0.02,
+          "avg60": 0.03,
+          "avg300": 0.05,
+          "total": 5732565.0
+        }
+      }
+    },
+    "notes": [
+      "Memory pressure looks healthy for gaming."
+    ]
+  },
+  "limitations": [
+    "LSFG-VK is not installed; frame generation is unavailable.",
+    "Intel HD 620 is an entry-level iGPU; frame generation is not recommended and AAA titles need 720p-class rendering.",
+    "MangoHud CSV logging is reliable for Vulkan applications in this build; OpenGL logging may produce no data."
+  ]
+}

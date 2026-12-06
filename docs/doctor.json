@@ -1,0 +1,123 @@
+{
+  "checks": [
+    {
+      "name": "python",
+      "status": "pass",
+      "detail": "3.14.4",
+      "fix": ""
+    },
+    {
+      "name": "os",
+      "status": "pass",
+      "detail": "Ubuntu 26.04 LTS / 7.0.0-44-generic",
+      "fix": ""
+    },
+    {
+      "name": "gpu",
+      "status": "pass",
+      "detail": "Intel Corporation Kaby Lake-U GT2 [HD Graphics 620] [8086:5916] vendor=intel",
+      "fix": ""
+    },
+    {
+      "name": "driver",
+      "status": "pass",
+      "detail": "i915",
+      "fix": ""
+    },
+    {
+      "name": "opengl",
+      "status": "pass",
+      "detail": "4.6 (Compatibility Profile) Mesa 26.0.8-1ubuntu0.3",
+      "fix": ""
+    },
+    {
+      "name": "vulkan",
+      "status": "pass",
+      "detail": "1.4.335 (Intel open-source Mesa driver)",
+      "fix": ""
+    },
+    {
+      "name": "mesa",
+      "status": "pass",
+      "detail": "Mesa driver detected",
+      "fix": ""
+    },
+    {
+      "name": "display",
+      "status": "pass",
+      "detail": "1920x1080 @ 59.96 Hz",
+      "fix": ""
+    },
+    {
+      "name": "mangohud",
+      "status": "pass",
+      "detail": "installed",
+      "fix": ""
+    },
+    {
+      "name": "gamemoderun",
+      "status": "pass",
+      "detail": "installed",
+      "fix": ""
+    },
+    {
+      "name": "sensors",
+      "status": "pass",
+      "detail": "installed",
+      "fix": ""
+    },
+    {
+      "name": "gamescope",
+      "status": "pass",
+      "detail": "installed",
+      "fix": ""
+    },
+    {
+      "name": "steam",
+      "status": "pass",
+      "detail": "installed",
+      "fix": ""
+    },
+    {
+      "name": "memory",
+      "status": "pass",
+      "detail": "3078 MiB available (60.6% used), zram devices=1",
+      "fix": ""
+    },
+    {
+      "name": "thermal",
+      "status": "pass",
+      "detail": "CPU 68.0 C, AC=yes",
+      "fix": ""
+    },
+    {
+      "name": "permissions",
+      "status": "pass",
+      "detail": "no root required; optimisations are process-local",
+      "fix": ""
+    },
+    {
+      "name": "config",
+      "status": "pass",
+      "detail": "/home/bezaleelpaul/.config/gpuforge",
+      "fix": ""
+    },
+    {
+      "name": "framegen",
+      "status": "warn",
+      "detail": "LSFG-VK not installed (optional)",
+      "fix": "Frame generation stays disabled; this is not a failure."
+    }
+  ],
+  "summary": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 0
+  },
+  "capabilities": {
+    "total": 11,
+    "supported": 10,
+    "unsupported": 1,
+    "experimental_supported": 3
+  }
+}

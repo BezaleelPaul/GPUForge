@@ -1,0 +1,47 @@
+GPUForge report
+============================================================
+Generated : 2026-12-01T19:36:16+0530
+System    : Ubuntu 26.04 LTS / 7.0.0-44-generic
+CPU       : Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz (2c/4t)
+RAM       : 7816 MiB total, 2939 MiB available
+GPU       : Intel Corporation Kaby Lake-U GT2 [HD Graphics 620] [8086:5916] driver=i915
+            OpenGL: 4.6 (Compatibility Profile) Mesa 26.0.8-1ubuntu0.3 | Vulkan: 1.4.335
+Display   : 1920x1080 @ 59.96 Hz (wayland)
+
+Capabilities: 10/11 supported (3 experimental)
+  [YES] intel.mesa_glthread              Mesa threaded OpenGL dispatch
+  [YES] intel.shader_cache               Persistent Mesa shader cache
+  [YES] intel.vk_present_immediate       Vulkan immediate present mode
+  [YES] intel.anv_queue_thread           Disable ANV extra queue thread
+  [YES] generic.gamemode                 Feral GameMode
+  [YES] generic.mangohud                 MangoHud telemetry
+  [YES] generic.proton_fsr               Proton FSR 1.0 upscaling
+  [YES] generic.gamescope_fsr            Gamescope FSR upscaling
+  [YES] generic.anti_lag                 Mesa anti-lag Vulkan layer
+  [YES] generic.vblank_off               Disable vsync (measurement only)
+  [no ] framegen.lsfg_vk                 LSFG-VK frame generation
+        reason: No lsfg-vk executable, library, Vulkan layer manifest, or config was found. Frame generation is unavailable.
+
+Recommended profile
+  preset      : performance
+  render      : 960x540
+  FSR         : True (strength 2)
+  GameMode    : True
+  MangoHud    : True
+  Gamescope   : True
+  env         :
+    MANGOHUD=1
+    MESA_SHADER_CACHE_MAX_SIZE=4G
+    WINE_FULLSCREEN_FSR=1
+    WINE_FULLSCREEN_FSR_STRENGTH=2
+    mesa_glthread=true
+  note: Starts at 960x540 and upscales to the display resolution; raise to native if FPS allows.
+  note: Device 5916 is a known Intel profile target.
+  note: Frame generation is not recommended on HD 620; see `gpuforge framegen status`.
+
+Frame generation: UNAVAILABLE - No lsfg-vk executable, library, Vulkan layer manifest, or config was found. Frame generation is unavailable.
+
+Limitations
+  - LSFG-VK is not installed; frame generation is unavailable.
+  - Intel HD 620 is an entry-level iGPU; frame generation is not recommended and AAA titles need 720p-class rendering.
+  - MangoHud CSV logging is reliable for Vulkan applications in this build; OpenGL logging may produce no data.

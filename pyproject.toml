@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpuforge"
+version = "0.1.0"
+description = "Universal low-end GPU performance optimisation layer for Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "GPUForge Contributors" }]
+keywords = ["linux", "gpu", "gaming", "mesa", "vulkan", "intel", "amd", "nvidia"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Hardware",
+  "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+gpuforge = "gpuforge.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["gpuforge*", "adapters*"]
+
+[tool.setuptools.package-data]
+gpuforge = ["profiles/builtin/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = [".git", "dist", "__pycache__"]

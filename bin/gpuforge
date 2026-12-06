@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Run GPUForge directly from a source checkout.
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m gpuforge "$@"

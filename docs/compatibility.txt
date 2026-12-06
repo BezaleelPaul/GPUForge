@@ -1,0 +1,29 @@
+INTEL: HD Graphics 620, 5916, 5917
+  driver: Mesa iris (OpenGL) + ANV (Vulkan)
+  supported: hardware detection, resolution scaling, Mesa shader cache, mesa_glthread, GameMode, MangoHud telemetry, FSR 1.0 via Proton or Gamescope
+  avoid: LSFG-VK frame generation, high-quality MSAA, native 1080p in AAA titles
+  notes: Dual-core/4-thread CPU + shared memory is the limiting factor. 960x540-1024x576 or 720p is realistic.
+
+INTEL: Iris Plus Graphics 640, 650, 5926, 5927
+  driver: Mesa iris + ANV
+  supported: all Intel features above
+  avoid: frame generation
+  notes: More GPU headroom than HD 620; native 720p is often viable.
+
+AMD: Vega integrated, RDNA integrated, Polaris, RDNA discrete
+  driver: amdgpu + Mesa RADV/radeonsi
+  supported: detection, RADV, mesa_glthread, FSR, GameMode, MangoHud
+  avoid: forced overclocking, unsupported RADV_PERFTEST flags
+  notes: Use RADV; verify the active Vulkan ICD before enabling tweaks.
+
+NVIDIA: GeForce 930MX, GeForce GTX/RTX
+  driver: NVIDIA proprietary (or nouveau)
+  supported: detection, shader disk cache, threaded GL, PRIME offload, NVAPI
+  avoid: frame generation on unsupported GPUs, blind PRIME offload
+  notes: Nouveau performance is far below the proprietary driver; verify which is loaded.
+
+GENERIC: unknown
+  driver: unknown
+  supported: detection, GameMode, MangoHud, resolution scaling
+  avoid: vendor-specific environment variables
+  notes: Conservative mode; benchmark before changing anything.

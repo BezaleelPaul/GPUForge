@@ -1,0 +1,291 @@
+{
+  "summary": {
+    "total": 11,
+    "supported": 10,
+    "unsupported": 1,
+    "experimental_supported": 3
+  },
+  "items": [
+    {
+      "id": "intel.mesa_glthread",
+      "name": "Mesa threaded OpenGL dispatch",
+      "category": "rendering",
+      "vendor": "intel",
+      "description": "Moves OpenGL command submission to a worker thread so the game thread spends less time serialising driver work.",
+      "expected_benefit": "Small-to-moderate FPS gain and better frame pacing in CPU-bound OpenGL games; most useful on 2-core/4-thread CPUs like the i5-7300U.",
+      "potential_cost": "Slightly higher CPU and memory use; a few old GL apps dislike it.",
+      "risk": "low",
+      "env": {
+        "mesa_glthread": "true"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Intel GPU",
+        "Mesa OpenGL driver",
+        "OpenGL game"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "Intel GPU + Mesa OpenGL detected"
+    },
+    {
+      "id": "intel.shader_cache",
+      "name": "Persistent Mesa shader cache",
+      "category": "shader",
+      "vendor": "intel",
+      "description": "Raises the on-disk Mesa shader cache ceiling so compiled shaders survive across runs and levels.",
+      "expected_benefit": "Fewer shader-compilation hitches after the first run.",
+      "potential_cost": "Up to 4 GiB of disk in the cache directory.",
+      "risk": "low",
+      "env": {
+        "MESA_SHADER_CACHE_MAX_SIZE": "4G"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Mesa driver"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Unset MESA_SHADER_CACHE_MAX_SIZE (the default cache limit applies).",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "Intel GPU + Mesa driver detected"
+    },
+    {
+      "id": "intel.vk_present_immediate",
+      "name": "Vulkan immediate present mode",
+      "category": "latency",
+      "vendor": "intel",
+      "description": "Asks Mesa's ANV Vulkan driver to use immediate presentation instead of FIFO/vsync when the application allows it.",
+      "expected_benefit": "Lower input latency and an uncapped render rate in some Vulkan titles.",
+      "potential_cost": "Visible screen tearing; some titles ignore the requested mode.",
+      "risk": "medium",
+      "env": {
+        "MESA_VK_WSI_PRESENT_MODE": "immediate"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Intel Vulkan (ANV)",
+        "Vulkan game"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": true,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "Intel Vulkan (ANV) detected"
+    },
+    {
+      "id": "intel.anv_queue_thread",
+      "name": "Disable ANV extra queue thread",
+      "category": "scheduling",
+      "vendor": "intel",
+      "description": "Disables one of ANV's submission helper threads on very small CPUs to reduce context switching.",
+      "expected_benefit": "Occasionally smoother latency on 2-core CPUs.",
+      "potential_cost": "Can reduce Vulkan throughput; behaviour is driver-version specific.",
+      "risk": "medium",
+      "env": {
+        "ANV_QUEUE_THREAD_DISABLE": "1"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Intel Vulkan (ANV)"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": true,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "Intel Vulkan (ANV) detected"
+    },
+    {
+      "id": "generic.gamemode",
+      "name": "Feral GameMode",
+      "category": "scheduling",
+      "vendor": "generic",
+      "description": "Wraps the game with GameMode, which temporarily requests a performance CPU/GPU profile while the process runs.",
+      "expected_benefit": "Better frame pacing and slightly higher clocks on CPU-bound titles.",
+      "potential_cost": "Higher power/heat while active; it does not raise maximum FPS by itself.",
+      "risk": "low",
+      "env": {},
+      "command_prefix": [
+        "gamemoderun"
+      ],
+      "requires": [
+        "gamemoderun"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "gamemoderun found"
+    },
+    {
+      "id": "generic.mangohud",
+      "name": "MangoHud telemetry",
+      "category": "telemetry",
+      "vendor": "generic",
+      "description": "Displays/logs FPS, frame time, GPU/CPU load, RAM and temperatures.",
+      "expected_benefit": "Makes real FPS, 1% lows and frame-time consistency measurable.",
+      "potential_cost": "Small rendering overhead; disable for the cleanest run.",
+      "risk": "low",
+      "env": {
+        "MANGOHUD": "1"
+      },
+      "command_prefix": [
+        "mangohud"
+      ],
+      "requires": [
+        "mangohud"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": false,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "mangohud found"
+    },
+    {
+      "id": "generic.proton_fsr",
+      "name": "Proton FSR 1.0 upscaling",
+      "category": "upscaling",
+      "vendor": "generic",
+      "description": "Asks Proton/Wine to render at a lower internal resolution and upscale with AMD FidelityFX Super Resolution 1.0.",
+      "expected_benefit": "Large FPS gain when GPU-bound, because far fewer pixels are shaded.",
+      "potential_cost": "Softer image and blurrier UI text; only applies to Proton/Wine games.",
+      "risk": "low",
+      "env": {
+        "WINE_FULLSCREEN_FSR": "1",
+        "WINE_FULLSCREEN_FSR_STRENGTH": "2"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Proton or Wine",
+        "Fullscreen or borderless game"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "Steam found; FSR applies to Proton titles"
+    },
+    {
+      "id": "generic.gamescope_fsr",
+      "name": "Gamescope FSR upscaling",
+      "category": "upscaling",
+      "vendor": "generic",
+      "description": "Runs the game through Gamescope at a lower render resolution and upscales to the display with FSR.",
+      "expected_benefit": "Resolution-independent FPS gain for Vulkan/GL games.",
+      "potential_cost": "Compositor overhead, possible input-latency increase; needs Gamescope.",
+      "risk": "medium",
+      "env": {},
+      "command_prefix": [],
+      "requires": [
+        "gamescope",
+        "Vulkan or OpenGL game"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "gamescope found"
+    },
+    {
+      "id": "generic.anti_lag",
+      "name": "Mesa anti-lag Vulkan layer",
+      "category": "latency",
+      "vendor": "generic",
+      "description": "Enables the VK_AMD_anti_lag implementation shipped with Mesa.",
+      "expected_benefit": "Reduced input latency in titles that support the extension.",
+      "potential_cost": "No effect in unsupported titles; experimental.",
+      "risk": "medium",
+      "env": {
+        "VK_INSTANCE_LAYERS": "VK_LAYER_MESA_anti_lag"
+      },
+      "command_prefix": [],
+      "requires": [
+        "Mesa Vulkan",
+        "VK_LAYER_MESA_anti_lag"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": true,
+      "benchmark_only": false,
+      "supported": true,
+      "reason": "VK_LAYER_MESA_anti_lag is available"
+    },
+    {
+      "id": "generic.vblank_off",
+      "name": "Disable vsync (measurement only)",
+      "category": "benchmarking",
+      "vendor": "generic",
+      "description": "Removes the vsync cap so you can see the real render rate. Only for benchmarking, never for normal play.",
+      "expected_benefit": "Reveals genuine uncapped FPS and frame time.",
+      "potential_cost": "Screen tearing and wasted power; not a gameplay optimisation.",
+      "risk": "low",
+      "env": {
+        "vblank_mode": "0"
+      },
+      "command_prefix": [],
+      "requires": [
+        "OpenGL game"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": false,
+      "verified": false,
+      "experimental": false,
+      "benchmark_only": true,
+      "supported": true,
+      "reason": "OpenGL renderer detected"
+    },
+    {
+      "id": "framegen.lsfg_vk",
+      "name": "LSFG-VK frame generation",
+      "category": "framegen",
+      "vendor": "generic",
+      "description": "Optional Vulkan frame-interpolation layer. Generated frames are NOT game-rendered FPS and add latency.",
+      "expected_benefit": "Higher displayed frame rate on supported hardware.",
+      "potential_cost": "Added latency, artefacts, and no gain in real render throughput.",
+      "risk": "high",
+      "env": {},
+      "command_prefix": [],
+      "requires": [
+        "LSFG-VK installed",
+        "Supported Vulkan GPU"
+      ],
+      "activation": "Process-local environment variable; no system files are modified.",
+      "rollback": "Do not pass this environment variable / wrapper.",
+      "benchmark_required": true,
+      "verified": false,
+      "experimental": true,
+      "benchmark_only": false,
+      "supported": false,
+      "reason": "No lsfg-vk executable, library, Vulkan layer manifest, or config was found. Frame generation is unavailable."
+    }
+  ]
+}
